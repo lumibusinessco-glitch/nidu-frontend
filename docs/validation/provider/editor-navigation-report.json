@@ -1,0 +1,9 @@
+{
+  "audits": [],
+  "checks": [
+    "Agenda deep link focuses availability after navigation; reload clears draft"
+  ],
+  "errors": [],
+  "mutations": [],
+  "passed": true
+}

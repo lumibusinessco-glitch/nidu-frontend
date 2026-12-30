@@ -1,0 +1,94 @@
+{
+  "audits": [
+    {
+      "name": "identificacion-natural-errores",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "identificacion-juridica-errores",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "identificacion-juridica",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "identificacion-juridica",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "identificacion-juridica",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "identificacion-juridica",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "identificacion-juridica",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "identificacion-juridica",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    },
+    {
+      "name": "revision-juridica",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "revision-juridica",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "revision-juridica",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "revision-juridica",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "revision-juridica",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "revision-juridica",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    }
+  ],
+  "checks": [
+    "Natural/legal fields and requirements, invalid formats/email/NIT digit, inline errors and focus, leading zeros, backward navigation, contact preserved and identification cleared on switch, masked review, all three public previews exclude identification/contact, pending verification, no transmission or browser persistence, reload clearing"
+  ],
+  "errors": [],
+  "mutations": [],
+  "passed": true
+}

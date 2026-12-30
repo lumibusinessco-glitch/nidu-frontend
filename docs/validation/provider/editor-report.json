@@ -1,0 +1,229 @@
+{
+  "audits": [
+    {
+      "name": "editor-domicilio",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "editor-domicilio",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "editor-domicilio",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "editor-domicilio",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "editor-domicilio",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "editor-domicilio",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    },
+    {
+      "name": "preview-domicilio",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "preview-domicilio",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "preview-domicilio",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "preview-domicilio",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "preview-domicilio",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "preview-domicilio",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    },
+    {
+      "name": "editor-hogar",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "editor-hogar",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "editor-hogar",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "editor-hogar",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "editor-hogar",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "editor-hogar",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    },
+    {
+      "name": "preview-hogar",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "preview-hogar",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "preview-hogar",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "preview-hogar",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "preview-hogar",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "preview-hogar",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    },
+    {
+      "name": "editor-guarderia",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "editor-guarderia",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "editor-guarderia",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "editor-guarderia",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "editor-guarderia",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "editor-guarderia",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    },
+    {
+      "name": "preview-guarderia",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "preview-guarderia",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "preview-guarderia",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "preview-guarderia",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "preview-guarderia",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "preview-guarderia",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    }
+  ],
+  "checks": [
+    "domicilio: independent fields, local photo, service add/edit/toggle/remove, valid availability and date exceptions, private preview, 100% draft still cannot publish",
+    "hogar: independent fields, local photo, service add/edit/toggle/remove, valid availability and date exceptions, private preview, 100% draft still cannot publish",
+    "guarderia: independent fields, local photo, service add/edit/toggle/remove, valid availability and date exceptions, private preview, 100% draft still cannot publish",
+    "Dashboard reflects three separate edited profiles; agenda anchor works; reload discards draft/photos"
+  ],
+  "errors": [],
+  "mutations": [],
+  "passed": true
+}

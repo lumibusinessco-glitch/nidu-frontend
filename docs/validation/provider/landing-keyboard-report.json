@@ -1,0 +1,52 @@
+{
+  "audits": [
+    {
+      "name": "landing-actual",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "landing-actual",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "landing-actual",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "landing-actual",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "landing-actual",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "landing-actual",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    }
+  ],
+  "checks": [
+    "CTA landing -> onboarding at 320",
+    "CTA landing -> onboarding at 360",
+    "CTA landing -> onboarding at 390",
+    "CTA landing -> onboarding at 768",
+    "CTA landing -> onboarding at 1024",
+    "CTA landing -> onboarding at 1440",
+    "Skip link targets main; Space toggles modality; visible field focus; Enter advances with heading focused"
+  ],
+  "errors": [],
+  "mutations": [],
+  "passed": true
+}

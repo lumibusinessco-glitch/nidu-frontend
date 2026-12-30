@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "checks": [
+    "Both provider variants, required fields, format/length, Unicode names, five document types, synthetic NIT arithmetic vectors (0/1/other remainder), no coercion of leading zeros, switching isolation, masked summaries and independent defaults"
+  ],
+  "assertions": 89
+}

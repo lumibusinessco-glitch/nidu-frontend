@@ -1,0 +1,171 @@
+{
+  "status": "passed",
+  "unresolvedFailures": [],
+  "revalidation": {
+    "date": "2026-12-28T22:26:28-05:00",
+    "applicationChanges": "None; existing corrections retained",
+    "dashboard": "exit 0; 59 audits; no JavaScript errors",
+    "lint": "npm.cmd run lint: exit 0",
+    "typecheck": "npm.cmd run typecheck: exit 0",
+    "build": "npm.cmd run build: exit 0; 17 static segment aliases added",
+    "export": "exit 0; 17 routes; no HTTP or JavaScript errors; onboarding/dashboard/editor/preview state and publication restriction verified",
+    "retainedEvidence": "Successful onboarding, pricing, keyboard and editor audits reused; historical editor focus failure remains resolved by targeted and export checks",
+    "environment": "PowerShell blocked npm.ps1 before execution; npm.cmd completed without changing execution policy"
+  },
+  "automatedAudits": 155,
+  "applicationRoutes": 17,
+  "businessCombinations": 7,
+  "checks": {
+    "lint": "exit 0",
+    "typecheck": "exit 0",
+    "build": "exit 0; npm postbuild added 17 static segment aliases",
+    "exportNormalization": "passed: bytes, idempotence, conflicts",
+    "browser": "Chrome headless",
+    "privacy": "No application submissions, credentials or browser persistence"
+  },
+  "kit": {
+    "filesChecked": 17,
+    "changed": 0,
+    "brandFilesChecked": 9,
+    "brandChanged": 0
+  },
+  "resolutions": [
+    {
+      "area": "onboarding",
+      "issue": "Ambiguous alert locator and field hint included in accessible name",
+      "result": "Corrected; full onboarding suite passed"
+    },
+    {
+      "area": "keyboard",
+      "issue": "Skip link did not focus main",
+      "result": "Corrected; targeted keyboard suite passed"
+    },
+    {
+      "area": "dashboard",
+      "issue": "Menu locator name changed; closed navigation excluded by role locator",
+      "result": "Selectors corrected; full dashboard suite passed"
+    },
+    {
+      "area": "editor",
+      "issue": "Presentation locator also matched named section",
+      "result": "Textbox locator used; all three editing flows and 36 audits passed"
+    },
+    {
+      "area": "editor",
+      "issue": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ ''\n- 'disponibilidad'\n\n    at C:\\Users\\angel\\Nidu\\nidu-front\\docs\\validation\\provider\\editor.cjs:104:12",
+      "resolutionReport": "editor-navigation-report.json",
+      "result": "Focus corrected previously; full editor suite and export passed again during UX review."
+    },
+    {
+      "area": "static export",
+      "issue": "Next 16.5.3 Windows separator mismatch caused navigation segment 404s",
+      "result": "Postbuild normalizes generated aliases; regression and exported navigation passed"
+    }
+  ],
+  "limitations": [
+    "Temporary in-memory drafts; reload or leaving demo discards them",
+    "No real accounts, identity verification, backend, database, payments, uploads, publication or booking engine",
+    "No screen-reader, physical-device, Firefox or Safari coverage; automated audits are not WCAG certification"
+  ],
+  "uxReview": {
+    "date": "2026-12-29T16:12:18.445Z",
+    "status": "passed",
+    "report": "../../revision-ux.md",
+    "suites": [
+      {
+        "name": "onboarding",
+        "passed": true,
+        "audits": 36
+      },
+      {
+        "name": "landing-keyboard",
+        "passed": true,
+        "audits": 6
+      },
+      {
+        "name": "dashboard",
+        "passed": true,
+        "audits": 59
+      },
+      {
+        "name": "editor",
+        "passed": true,
+        "audits": 36
+      },
+      {
+        "name": "export",
+        "passed": true,
+        "audits": 1
+      },
+      {
+        "name": "ux",
+        "passed": true,
+        "audits": 3
+      }
+    ],
+    "checks": [
+      "lint exit 0",
+      "typecheck exit 0",
+      "build exit 0 including postbuild",
+      "17 exported routes HTTP 200",
+      "7 modality combinations and all prices",
+      "No fake accounts, verification, payment or publication",
+      "No preloaded sample contact data",
+      "No browser persistence or application submissions"
+    ],
+    "resolvedTestIssues": [
+      "Old-code regex matched part of the QA phone; fixed word boundaries",
+      "Route audit started before metadata arrived; await nonempty title without disabling axe checks"
+    ]
+  },
+  "identificationReview": {
+    "date": "2026-12-29T16:37:10.221Z",
+    "status": "passed",
+    "report": "../../onboarding-identificacion.md",
+    "modelAssertions": 89,
+    "suites": [
+      {
+        "name": "onboarding",
+        "passed": true,
+        "audits": 36
+      },
+      {
+        "name": "dashboard",
+        "passed": true,
+        "audits": 59
+      },
+      {
+        "name": "ux",
+        "passed": true,
+        "audits": 3
+      },
+      {
+        "name": "export",
+        "passed": true,
+        "audits": 1
+      },
+      {
+        "name": "personal",
+        "passed": true,
+        "audits": 14
+      }
+    ],
+    "reusedAudits": {
+      "landing": 6,
+      "editors": 36
+    },
+    "checks": [
+      "lint exit 0",
+      "typecheck exit 0",
+      "build exit 0 including postbuild",
+      "17 exported routes HTTP 200",
+      "natural/legal conditional validation",
+      "no private identification in three public previews",
+      "no personal data submissions, URLs or browser storage",
+      "synthetic fixtures only"
+    ],
+    "resolvedTestIssues": [
+      "Editorial check falsely matched the document type Permiso por Protección Temporal; narrowed matching to development notices"
+    ]
+  }
+}

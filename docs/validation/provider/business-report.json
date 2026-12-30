@@ -1,0 +1,80 @@
+{
+  "combinations": [
+    {
+      "selection": [
+        "domicilio"
+      ],
+      "basic": 49000,
+      "premium": 99000,
+      "duplicatesPrevented": true
+    },
+    {
+      "selection": [
+        "hogar"
+      ],
+      "basic": 49000,
+      "premium": 99000,
+      "duplicatesPrevented": true
+    },
+    {
+      "selection": [
+        "domicilio",
+        "hogar"
+      ],
+      "basic": 69000,
+      "premium": 129000,
+      "duplicatesPrevented": true
+    },
+    {
+      "selection": [
+        "guarderia"
+      ],
+      "basic": 49000,
+      "premium": 99000,
+      "duplicatesPrevented": true
+    },
+    {
+      "selection": [
+        "domicilio",
+        "guarderia"
+      ],
+      "basic": 69000,
+      "premium": 129000,
+      "duplicatesPrevented": true
+    },
+    {
+      "selection": [
+        "hogar",
+        "guarderia"
+      ],
+      "basic": 69000,
+      "premium": 129000,
+      "duplicatesPrevented": true
+    },
+    {
+      "selection": [
+        "domicilio",
+        "hogar",
+        "guarderia"
+      ],
+      "basic": 89000,
+      "premium": 159000,
+      "duplicatesPrevented": true
+    }
+  ],
+  "publication": [
+    {
+      "modality": "domicilio",
+      "requirementsAndMembershipAndVerificationChecked": true
+    },
+    {
+      "modality": "hogar",
+      "requirementsAndMembershipAndVerificationChecked": true
+    },
+    {
+      "modality": "guarderia",
+      "requirementsAndMembershipAndVerificationChecked": true
+    }
+  ],
+  "passed": true
+}

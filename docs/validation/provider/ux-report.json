@@ -1,0 +1,28 @@
+{
+  "audits": [
+    {
+      "name": "ux-creditos",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "ux-revision-texto-largo",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "ux-configuracion-texto-largo",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    }
+  ],
+  "checks": [
+    "Empty dashboard/agenda and missing profiles offer contextual next steps; no preloaded contact data; credits retained; long contact values wrap at 320px; no account/payment/verification success or activation controls; Premium remains coming soon"
+  ],
+  "errors": [],
+  "mutations": [],
+  "passed": true
+}

@@ -1,0 +1,146 @@
+{
+  "browser": "159.0.8154.59",
+  "states": [
+    {
+      "width": 320,
+      "state": "mobile-menu",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "state": "provider-dialog-from-mobile-menu",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "state": "Buscar cuidador",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "state": "Conocer el plan Básico",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "state": "Créditos fotográficos",
+      "violations": []
+    },
+    {
+      "width": 360,
+      "state": "mobile-menu",
+      "violations": []
+    },
+    {
+      "width": 360,
+      "state": "provider-dialog-from-mobile-menu",
+      "violations": []
+    },
+    {
+      "width": 360,
+      "state": "Buscar cuidador",
+      "violations": []
+    },
+    {
+      "width": 360,
+      "state": "Conocer el plan Básico",
+      "violations": []
+    },
+    {
+      "width": 360,
+      "state": "Créditos fotográficos",
+      "violations": []
+    },
+    {
+      "width": 390,
+      "state": "mobile-menu",
+      "violations": []
+    },
+    {
+      "width": 390,
+      "state": "provider-dialog-from-mobile-menu",
+      "violations": []
+    },
+    {
+      "width": 390,
+      "state": "Buscar cuidador",
+      "violations": []
+    },
+    {
+      "width": 390,
+      "state": "Conocer el plan Básico",
+      "violations": []
+    },
+    {
+      "width": 390,
+      "state": "Créditos fotográficos",
+      "violations": []
+    },
+    {
+      "width": 768,
+      "state": "mobile-menu",
+      "violations": []
+    },
+    {
+      "width": 768,
+      "state": "provider-dialog-from-mobile-menu",
+      "violations": []
+    },
+    {
+      "width": 768,
+      "state": "Buscar cuidador",
+      "violations": []
+    },
+    {
+      "width": 768,
+      "state": "Conocer el plan Básico",
+      "violations": []
+    },
+    {
+      "width": 768,
+      "state": "Créditos fotográficos",
+      "violations": []
+    },
+    {
+      "width": 1024,
+      "state": "Buscar cuidador",
+      "violations": []
+    },
+    {
+      "width": 1024,
+      "state": "Conocer el plan Básico",
+      "violations": []
+    },
+    {
+      "width": 1024,
+      "state": "Créditos fotográficos",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "state": "Buscar cuidador",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "state": "Conocer el plan Básico",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "state": "Créditos fotográficos",
+      "violations": []
+    }
+  ],
+  "shortViewport": {
+    "width": 320,
+    "height": 568,
+    "clientHeight": 536,
+    "scrollHeight": 629,
+    "top": 16,
+    "bottom": 552,
+    "closeReachable": true
+  },
+  "axeVersion": "4.14.1",
+  "passed": true
+}

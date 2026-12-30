@@ -1,0 +1,87 @@
+{
+  "audits": [
+    {
+      "name": "export-preview",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "violations": []
+    }
+  ],
+  "routes": [
+    {
+      "route": "/",
+      "status": 200
+    },
+    {
+      "route": "/registro/prestador",
+      "status": 200
+    },
+    {
+      "route": "/negocio",
+      "status": 200
+    },
+    {
+      "route": "/negocio/perfiles",
+      "status": 200
+    },
+    {
+      "route": "/negocio/agenda",
+      "status": 200
+    },
+    {
+      "route": "/negocio/reservas",
+      "status": 200
+    },
+    {
+      "route": "/negocio/clientes",
+      "status": 200
+    },
+    {
+      "route": "/negocio/calificaciones",
+      "status": 200
+    },
+    {
+      "route": "/negocio/estadisticas",
+      "status": 200
+    },
+    {
+      "route": "/negocio/membresia",
+      "status": 200
+    },
+    {
+      "route": "/negocio/configuracion",
+      "status": 200
+    },
+    {
+      "route": "/negocio/perfiles/domicilio",
+      "status": 200
+    },
+    {
+      "route": "/negocio/perfiles/domicilio/vista-previa",
+      "status": 200
+    },
+    {
+      "route": "/negocio/perfiles/hogar",
+      "status": 200
+    },
+    {
+      "route": "/negocio/perfiles/hogar/vista-previa",
+      "status": 200
+    },
+    {
+      "route": "/negocio/perfiles/guarderia",
+      "status": 200
+    },
+    {
+      "route": "/negocio/perfiles/guarderia/vista-previa",
+      "status": 200
+    }
+  ],
+  "checks": [
+    "All 17 application routes directly accessible; exported client navigation retains drafts; private preview and blocked publish; agenda keyboard focus; stale error clears; reload clears state; no HTTP/JS errors or submissions"
+  ],
+  "errors": [],
+  "mutations": [],
+  "httpErrors": [],
+  "passed": true
+}

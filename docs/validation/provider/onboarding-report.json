@@ -1,0 +1,263 @@
+{
+  "audits": [
+    {
+      "name": "modalidades",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "modalidades",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "modalidades",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "modalidades",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "modalidades",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "modalidades",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    },
+    {
+      "name": "datos-personales",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "datos-personales",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "datos-personales",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "datos-personales",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "datos-personales",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "datos-personales",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    },
+    {
+      "name": "revision-datos",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "revision-datos",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "revision-datos",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "revision-datos",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "revision-datos",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "revision-datos",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    },
+    {
+      "name": "perfiles-iniciales",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "perfiles-iniciales",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "perfiles-iniciales",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "perfiles-iniciales",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "perfiles-iniciales",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "perfiles-iniciales",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    },
+    {
+      "name": "membresias",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "membresias",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "membresias",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "membresias",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "membresias",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "membresias",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    },
+    {
+      "name": "bienvenida",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "bienvenida",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "bienvenida",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "bienvenida",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "bienvenida",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "bienvenida",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    }
+  ],
+  "combinations": [
+    {
+      "mask": 1,
+      "count": 1,
+      "correctPrice": true
+    },
+    {
+      "mask": 2,
+      "count": 1,
+      "correctPrice": true
+    },
+    {
+      "mask": 3,
+      "count": 2,
+      "correctPrice": true
+    },
+    {
+      "mask": 4,
+      "count": 1,
+      "correctPrice": true
+    },
+    {
+      "mask": 5,
+      "count": 2,
+      "correctPrice": true
+    },
+    {
+      "mask": 6,
+      "count": 2,
+      "correctPrice": true
+    },
+    {
+      "mask": 7,
+      "count": 3,
+      "correctPrice": true
+    }
+  ],
+  "checks": [
+    "CTA, seven combinations, six steps, invalid phone, back navigation, contact review without account or verification simulation, isolated profiles, skip configuration, pricing, no storage/submission"
+  ],
+  "errors": [],
+  "mutations": [],
+  "passed": true
+}

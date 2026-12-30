@@ -1,0 +1,364 @@
+{
+  "audits": [
+    {
+      "name": "panel-sin-perfiles",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "violations": []
+    },
+    {
+      "name": "menu-panel",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "inicio-panel",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "perfiles",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "agenda",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "reservas",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "clientes",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "calificaciones",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "estadisticas",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "membresia",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "configuracion",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "menu-panel",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "inicio-panel",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "perfiles",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "agenda",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "reservas",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "clientes",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "calificaciones",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "estadisticas",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "membresia",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "configuracion",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "menu-panel",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "inicio-panel",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "perfiles",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "agenda",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "reservas",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "clientes",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "calificaciones",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "estadisticas",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "membresia",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "configuracion",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "menu-panel",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "inicio-panel",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "perfiles",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "agenda",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "reservas",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "clientes",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "calificaciones",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "estadisticas",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "membresia",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "configuracion",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "inicio-panel",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "perfiles",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "agenda",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "reservas",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "clientes",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "calificaciones",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "estadisticas",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "membresia",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "configuracion",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "inicio-panel",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    },
+    {
+      "name": "perfiles",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    },
+    {
+      "name": "agenda",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    },
+    {
+      "name": "reservas",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    },
+    {
+      "name": "clientes",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    },
+    {
+      "name": "calificaciones",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    },
+    {
+      "name": "estadisticas",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    },
+    {
+      "name": "membresia",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    },
+    {
+      "name": "configuracion",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    }
+  ],
+  "checks": [
+    "Direct empty entry, wizard -> dashboard state, nine routes, responsive menu Escape/focus/close-on-navigation, draft cards, no duplicates, empty business data, membership, reload clearing, direct profile addition, skip link"
+  ],
+  "errors": [],
+  "mutations": [],
+  "passed": true
+}

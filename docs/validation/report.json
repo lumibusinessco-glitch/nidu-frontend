@@ -1,0 +1,81 @@
+{
+  "viewports": [
+    {
+      "width": 320,
+      "viewport": 320,
+      "scrollWidth": 320,
+      "overflow": [],
+      "imagesLoaded": true,
+      "font": "manrope, \"manrope Fallback\", Arial, sans-serif",
+      "violations": []
+    },
+    {
+      "width": 360,
+      "viewport": 360,
+      "scrollWidth": 360,
+      "overflow": [],
+      "imagesLoaded": true,
+      "font": "manrope, \"manrope Fallback\", Arial, sans-serif",
+      "violations": []
+    },
+    {
+      "width": 390,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "overflow": [],
+      "imagesLoaded": true,
+      "font": "manrope, \"manrope Fallback\", Arial, sans-serif",
+      "violations": []
+    },
+    {
+      "width": 768,
+      "viewport": 768,
+      "scrollWidth": 768,
+      "overflow": [],
+      "imagesLoaded": true,
+      "font": "manrope, \"manrope Fallback\", Arial, sans-serif",
+      "violations": []
+    },
+    {
+      "width": 1024,
+      "viewport": 1024,
+      "scrollWidth": 1024,
+      "overflow": [],
+      "imagesLoaded": true,
+      "font": "manrope, \"manrope Fallback\", Arial, sans-serif",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "overflow": [],
+      "imagesLoaded": true,
+      "font": "manrope, \"manrope Fallback\", Arial, sans-serif",
+      "violations": []
+    }
+  ],
+  "interactions": [
+    "Mobile menu opens, Escape restores focus, navigation focuses section: 320",
+    "Owner dialog focus, containment, Escape, restore: 320",
+    "Mobile menu opens, Escape restores focus, navigation focuses section: 360",
+    "Owner dialog focus, containment, Escape, restore: 360",
+    "Mobile menu opens, Escape restores focus, navigation focuses section: 390",
+    "Owner dialog focus, containment, Escape, restore: 390",
+    "Mobile menu opens, Escape restores focus, navigation focuses section: 768",
+    "Owner dialog focus, containment, Escape, restore: 768",
+    "Owner dialog focus, containment, Escape, restore: 1024",
+    "Owner dialog focus, containment, Escape, restore: 1440",
+    "Ofrecer mis servicios: informational dialog opens and closes",
+    "Conocer el plan Básico: informational dialog opens and closes",
+    "Encontrar cuidadores: informational dialog opens and closes",
+    "Explorar hogares: informational dialog opens and closes",
+    "Explorar guarderías: informational dialog opens and closes",
+    "Créditos fotográficos: informational dialog opens and closes",
+    "Premium not actionable; no forms/storage; one h1; es-CO",
+    "Skip link keyboard navigation"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "passed": true
+}

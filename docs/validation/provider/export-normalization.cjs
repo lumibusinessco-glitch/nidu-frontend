@@ -1,0 +1,17 @@
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
+const assert = require('node:assert/strict');
+const {normalizeStaticExport} = require('../../../scripts/normalize-static-export.cjs');
+const root = fs.mkdtempSync(path.join(os.tmpdir(), 'nidu-export-qa-'));
+const source = path.join(root, 'negocio', '__next.!KGRlbW8p', 'negocio', '__PAGE__.txt');
+fs.mkdirSync(path.dirname(source), {recursive:true});
+fs.writeFileSync(source, 'fixture-segment');
+assert.equal(normalizeStaticExport(root),1);
+const target = path.join(root,'negocio','__next.!KGRlbW8p.negocio.__PAGE__.txt');
+assert.equal(fs.readFileSync(target,'utf8'),'fixture-segment');
+assert.equal(fs.readFileSync(source,'utf8'),'fixture-segment');
+assert.equal(normalizeStaticExport(root),0);
+fs.writeFileSync(target,'conflicting-data');
+assert.throws(()=>normalizeStaticExport(root),/Conflicting static segment/);
+console.log('PASS: Windows-shaped segment paths, byte preservation, idempotence, conflict guard');
