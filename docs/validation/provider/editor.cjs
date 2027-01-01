@@ -15,7 +15,7 @@ const { seed, widths } = require('./onboarding.cjs');
     await page.waitForURL('**/negocio');
     for (const id of ['domicilio', 'hogar', 'guarderia']) {
       await goProfiles();
-      await page.locator('[data-profile="' + id + '"]').getByRole('link', { name: /^Configurar/ }).click();
+      await page.locator('[data-profile="' + id + '"]').getByRole('link', { name: /^Editar perfil/ }).click();
       await page.waitForURL('**/negocio/perfiles/' + id);
       assert.equal(await page.getByLabel('Nombre público', { exact: true }).inputValue(), '', 'Other profiles stay independent');
       await page.getByLabel('Nombre público', { exact: true }).fill('Cuidado de ejemplo ' + id);
@@ -71,11 +71,11 @@ const { seed, widths } = require('./onboarding.cjs');
       await page.getByRole('link', { name: 'Vista previa privada', exact: true }).click();
       await page.waitForURL('**/vista-previa');
       assert.equal(await page.locator('h1').innerText(), 'Cuidado de ejemplo ' + id);
-      assert.match(await page.locator('.preview-services').innerText(), /35.000/);
-      assert.doesNotMatch(await page.locator('.preview-services').innerText(), /Servicio deshabilitado/);
-      assert.match(await page.locator('.preview-profile').innerText(), /20\/05\/2030/);
-      assert.equal(await page.locator('.preview-gallery img').count(), 1);
-      assert.equal(await page.getByRole('button', { name: /Reservar|Contratar/ }).count(), 0);
+      assert.match(await page.locator('.public-services').innerText(), /35.000/);
+      assert.doesNotMatch(await page.locator('.public-services').innerText(), /Servicio deshabilitado/);
+      assert.equal(await page.getByRole('table', { name: /^Disponibilidad de/ }).count(), 1); // Date exception behavior is covered by publication.cjs using a current date.
+      assert.equal(await page.locator('.public-gallery img').count(), 1);
+      assert.equal(await page.getByRole('button', { name: 'Solicitar reserva', exact: true }).isDisabled(), true);
       for (const width of widths) {
         await page.setViewportSize({ width, height: 900 });
         await audit(page, 'preview-' + id, report, width === 320 || width === 1440);
@@ -84,7 +84,7 @@ const { seed, widths } = require('./onboarding.cjs');
       assert.equal(await page.getByLabel('Nombre público', { exact: true }).inputValue(), 'Cuidado de ejemplo ' + id);
       await page.getByRole('checkbox', { name: 'Servicio 2 habilitado' }).check();
       await page.getByRole('link', { name: 'Vista previa privada', exact: true }).click();
-      assert.match(await page.locator('.preview-services').innerText(), /55.000/);
+      assert.match(await page.locator('.public-services').innerText(), /55.000/);
       await page.getByRole('link', { name: 'Volver a configurar' }).click();
       await page.getByRole('button', { name: 'Eliminar servicio 2', exact: true }).click();
       assert.equal(await page.locator('.service-editor-card').count(), 1);

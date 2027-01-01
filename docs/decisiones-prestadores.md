@@ -18,7 +18,7 @@ Los perfiles tienen presentación, servicios, tarifas, fotos, disponibilidad y r
 
 El desglose explica el total del paquete: primer perfil y adicionales, no membresías independientes por perfil. Registro y configuración gratuitos; hoy se paga $0. Premium aparece como «Próximamente» y no se contrata. No se cobra comisión por reserva.
 
-La publicación requiere una membresía activa, verificación real y requisitos completos del perfil. El paso de revisión de datos no concede verificación de correo ni de identidad. No existe ningún control que active membresías o publique perfiles en esta fase.
+La publicación real requiere una membresía activa, verificación real y requisitos completos del perfil. El paso de revisión de datos no concede verificación de correo ni de identidad. No existe ningún control que active membresías o publique perfiles para otras personas en esta fase. Desde el 30 de diciembre se permite un recorrido independiente de visibilidad en la sesión, descrito en [perfiles-publicos.md](perfiles-publicos.md), sin modificar esas condiciones.
 
 Los importes se editan en pesos colombianos enteros positivos. Capacidad y duración de visitas también requieren enteros positivos. Para considerar completos los servicios, debe existir al menos uno habilitado y todos los habilitados deben tener nombre y tarifa válidos; un servicio incompleto deshabilitado no se muestra en la vista previa. La configuración puede permanecer incompleta como borrador.
 

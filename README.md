@@ -10,6 +10,8 @@ La [revisión integral de UX](docs/revision-ux.md) documenta los textos comercia
 
 El [paso de identificación](docs/onboarding-identificacion.md) distingue persona natural y jurídica, con validaciones por tipo y documentos privados separados de los perfiles.
 
+Los [perfiles públicos](docs/perfiles-publicos.md) tienen páginas independientes del panel para las tres modalidades, vista previa compartida y un recorrido de visibilidad limitado a la sesión. La documentación distingue este recorrido de la publicación real y contiene el TODO para retirar el estado temporal.
+
 ## Ejecutar localmente
 
 Desde la raíz del repositorio, con Node.js y npm instalados:

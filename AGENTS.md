@@ -28,3 +28,7 @@ Toda interfaz debe usar lenguaje comercial, natural, cálido y útil para el usu
 - Al cambiar textos o controles, actualizar las pruebas afectadas y verificar los recorridos, el teclado y las resoluciones correspondientes. No ocultar problemas mediante mensajes de éxito ni eliminar validaciones funcionales.
 
 Estas instrucciones reemplazan las indicaciones anteriores que exigían avisos de demostración o una verificación simulada en pantalla. Las decisiones y los límites técnicos se mantienen en `docs/decisiones-prestadores.md` y `docs/revision-ux.md`; no modificar el kit original.
+
+## Perfil público y alcance de sesión
+
+Por solicitud expresa del 30 de diciembre de 2026 se permite recorrer la visibilidad de perfiles únicamente durante la sesión. Identificar este alcance con lenguaje comercial breve («Visible en esta sesión»), sin afirmar una publicación accesible a otras personas ni activar membresía o verificación. La publicación real conserva todos sus requisitos. No exponer identificación, NIT, teléfono, correo, dirección exacta ni contactos externos en perfiles o resúmenes compartidos. Mantener la capa temporal aislada y su retirada documentada en `docs/perfiles-publicos.md`.

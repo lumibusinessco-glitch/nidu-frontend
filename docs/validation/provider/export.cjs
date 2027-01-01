@@ -23,7 +23,7 @@ const { seed, continueStep } = require('./onboarding.cjs');
   await page.getByRole('link',{name:'Ir a mi panel'}).click();
   await page.waitForURL('**/negocio');
   assert.equal(await page.locator('.business-profile-card').count(),3);
-  await page.locator('[data-profile="domicilio"]').getByRole('link',{name:/^Configurar/}).click();
+  await page.locator('[data-profile="domicilio"]').getByRole('link',{name:/^Editar perfil/}).click();
   await page.getByLabel('Nombre público',{exact:true}).fill('Borrador en exportación');
   await page.getByRole('link',{name:'Vista previa privada',exact:true}).click();
   await page.waitForURL('**/vista-previa');

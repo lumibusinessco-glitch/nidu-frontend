@@ -72,7 +72,7 @@ async function fillLegal(page) {
   for(const value of privateValues)assert.equal((await page.locator('body').innerText()).includes(value),false);
   for(const id of ['domicilio','hogar','guarderia']){
    await page.locator('#business-navigation').getByRole('link',{name:'Mis perfiles',exact:true}).click();
-   await page.locator('[data-profile="'+id+'"]').getByRole('link',{name:/^Configurar/}).click();
+   await page.locator('[data-profile="'+id+'"]').getByRole('link',{name:/^Editar perfil/}).click();
    await page.getByLabel('Nombre público',{exact:true}).fill('Cuidado Ficticio '+id);
    assert.equal(await page.getByRole('button',{name:'Publicar perfil',exact:true}).isDisabled(),true);
    await page.getByRole('link',{name:'Vista previa privada',exact:true}).click();

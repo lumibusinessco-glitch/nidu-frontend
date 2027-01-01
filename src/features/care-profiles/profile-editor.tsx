@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect } from "react";
 import { Field, TextArea } from "@/components/ui/form-field";
 import { useDemo } from "@/features/onboarding/demo-state";
-import { canPublish } from "@/features/membership/model";
+import { PublicationControls } from "./publication-controls";
 import { EssentialFields } from "./essential-fields";
 import { modalities, profileProgress, profileRequirements, type Modality, type CareProfile } from "./model";
 import { PhotosEditor } from "./photos-editor";
@@ -41,7 +41,6 @@ function EditorContent({ profile }: { profile: CareProfile }) {
   const modality = modalities.find((item) => item.id === id)!;
   const requirements = profileRequirements(profile);
   const progress = profileProgress(profile);
-  const publishAllowed = canPublish(profile, "inactive", false);
   const placeLabel = id === "domicilio" ? "Cobertura" : "Instalaciones";
   function update(patch: Partial<CareProfile>) { updateProfile(id, patch); }
   return <div className="profile-editor">
@@ -51,12 +50,13 @@ function EditorContent({ profile }: { profile: CareProfile }) {
     <nav className="editor-navigation" aria-label="Secciones del perfil">
       {[["presentacion", "Presentación"], ["servicios", "Servicios y tarifas"], ["cobertura", placeLabel], ["disponibilidad", "Disponibilidad"], ["publicacion", "Publicación"]].map(([anchor, label]) => <a href={`#${anchor}`} key={anchor}>{label}</a>)}
     </nav>
-    <section id="presentacion" tabIndex={-1} className="editor-section" aria-labelledby="presentation-title"><h2 id="presentation-title">Presentación</h2><EssentialFields profile={profile} onChange={update} /><PhotosEditor profile={profile} /></section>
+    <section id="presentacion" tabIndex={-1} className="editor-section" aria-labelledby="presentation-title"><h2 id="presentation-title">Presentación</h2><EssentialFields profile={profile} onChange={update} includePublicDetails /><PhotosEditor profile={profile} /></section>
     <section id="servicios" tabIndex={-1} className="editor-section" aria-labelledby="services-title"><h2 id="services-title">Servicios y tarifas</h2><ServicesEditor profile={profile} /></section>
     <section id="cobertura" tabIndex={-1} className="editor-section" aria-labelledby="coverage-title"><h2 id="coverage-title">{placeLabel}</h2>
       {id === "domicilio" ? <div className="form-stack">
         <TextArea label="Zonas de desplazamiento" maxLength={2000} value={profile.coverage} onChange={(event) => update({ coverage: event.target.value })} placeholder="Barrios, zonas o municipios que puedes visitar" />
         <Field label="Duración de las visitas (minutos)" type="number" min={1} step={1} value={profile.visitDuration} onChange={(event) => update({ visitDuration: event.target.value })} />
+        <TextArea label="Condiciones de atención" maxLength={2000} value={profile.conditions} onChange={(event) => update({ conditions: event.target.value })} placeholder="Preparación de la visita y cuidados que puedes ofrecer" />
       </div> : <div className="form-stack">
         <TextArea label={id === "hogar" ? "Características de vivienda y espacios" : "Descripción de instalaciones y espacios"} maxLength={3000} value={profile.facilities} onChange={(event) => update({ facilities: event.target.value })} placeholder="Describe las zonas de descanso, juego y cuidado" />
         <Field label="Capacidad de mascotas" type="number" min={1} step={1} value={profile.capacity} onChange={(event) => update({ capacity: event.target.value })} hint="Número máximo de mascotas atendidas al mismo tiempo." />
@@ -69,7 +69,7 @@ function EditorContent({ profile }: { profile: CareProfile }) {
       <label className="check-pill"><input type="checkbox" checked={profile.requirementsAccepted} onChange={(event) => update({ requirementsAccepted: event.target.checked })} />He revisado la información y los requisitos de este perfil.</label>
       <ul className="requirements-list">{requirements.map((requirement) => <li key={requirement.label}><span aria-hidden="true">{requirement.complete ? "✓" : "○"}</span><span>{requirement.label}<small>{requirement.complete ? "Completo en el borrador" : "Pendiente"}</small></span></li>)}</ul>
       <div className="soft-card" id="publication-blockers"><h3>Antes de publicar</h3><ul className="pending-list"><li>Membresía Básico: sin activar.</li><li>Identidad y correo: verificación pendiente.</li><li>Requisitos del perfil: {requirements.every((item) => item.complete) ? "completos en este borrador" : "pendientes"}.</li></ul><Link className="quiet-link" href="/negocio/membresia">Ver membresías</Link></div>
-      <button type="button" className="button self-start" disabled={!publishAllowed} aria-describedby="publication-blockers">Publicar perfil</button>
+      <PublicationControls profile={profile} />
     </section>
   </div>;
 }

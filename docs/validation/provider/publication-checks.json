@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-30T22:59:17.530Z",
+  "status": "passed",
+  "lint": {
+    "command": "npm.cmd run lint",
+    "exitCode": 0
+  },
+  "typecheck": {
+    "command": "npm.cmd run typecheck",
+    "exitCode": 0
+  },
+  "build": {
+    "command": "npm.cmd run build",
+    "exitCode": 0,
+    "generatedPages": 23,
+    "applicationRoutes": 20,
+    "normalizedAliases": 20
+  },
+  "browser": {
+    "report": "publication-report.json",
+    "exitCode": 0,
+    "audits": 23,
+    "widths": [
+      320,
+      360,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "javascriptErrors": [],
+    "httpErrors": [],
+    "mutations": []
+  },
+  "model": {
+    "report": "publication-model-report.json",
+    "exitCode": 0,
+    "passed": true
+  },
+  "visualReview": [
+    "public-domicilio-1440.png",
+    "public-domicilio-320.png"
+  ],
+  "resolvedValidationIncidents": [
+    "PowerShell log capture reported NativeCommandError for npm notices and exit 1 despite complete export. Direct npm.cmd run build subsequently returned exit 0 without source changes.",
+    "Initial browser run overlapped export regeneration and found /registro/prestador unavailable. Rerun used the completed export.",
+    "New-tab QA initially attempted context.newPage on the implicit context from browser.newPage. Test now creates an explicit separate context; final complete suite passed."
+  ],
+  "scope": "Only publication model and targeted browser suite executed. Prior reports retained; affected historical selectors updated without rerunning unrelated suites.",
+  "limitations": [
+    "Session visibility only; real publication retains membership and verification requirements",
+    "No real reservations, authentication, payments or persistence",
+    "Privacy patterns do not replace image/content moderation",
+    "Chrome and automated axe checks are not exhaustive cross-browser or assistive-technology certification"
+  ],
+  "unresolvedFailures": []
+}

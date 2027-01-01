@@ -167,5 +167,17 @@
     "resolvedTestIssues": [
       "Editorial check falsely matched the document type Permiso por Protección Temporal; narrowed matching to development notices"
     ]
-  }
+  },
+  "publicationReview": {
+    "date": "2026-12-30T22:59:17.530Z",
+    "status": "passed",
+    "documentation": "../../perfiles-publicos.md",
+    "checks": "publication-checks.json",
+    "modelReport": "publication-model-report.json",
+    "browserReport": "publication-report.json",
+    "audits": 23,
+    "applicationRoutes": 20,
+    "unresolvedFailures": []
+  },
+  "auditScopeNote": "Top-level automatedAudits/applicationRoutes describe retained identification-review evidence. publicationReview is the latest targeted validation; historical suites were not rerun."
 }

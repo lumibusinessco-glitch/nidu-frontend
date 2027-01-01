@@ -46,7 +46,7 @@ async function navigate(page, label, route) {
           for (const id of ['domicilio', 'hogar', 'guarderia']) {
             const card = page.locator(`[data-profile="${id}"]`);
             assert.match(await card.innerText(), /Borrador.*No publicado/);
-            assert.equal(await card.getByRole('link', { name: /^Configurar/ }).getAttribute('href'), `/negocio/perfiles/${id}`);
+            assert.equal(await card.getByRole('link', { name: /^Editar perfil/ }).getAttribute('href'), `/negocio/perfiles/${id}`);
             assert.equal(await card.getByRole('link', { name: /^Vista previa/ }).getAttribute('href'), `/negocio/perfiles/${id}/vista-previa`);
           }
         }

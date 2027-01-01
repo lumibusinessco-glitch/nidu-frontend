@@ -5,17 +5,18 @@ export const modalities = [
 ] as const;
 export type Modality = typeof modalities[number]["id"];
 export const speciesOptions = ["Perros", "Gatos", "Conejos", "Aves", "Otras especies"] as const;
+export const sizeOptions = ["Pequeños", "Medianos", "Grandes"] as const;
 export const weekdays = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"] as const;
 export type ProfileStatus = "draft" | "published";
 export type Service = { id: string; name: string; enabled: boolean; price: string; unit: "visita" | "día" | "noche" | "hora" };
 export type LocalPhoto = { id: string; name: string; url: string };
 export type CareProfile = {
-  modality: Modality; status: ProfileStatus; publicName: string; description: string; city: string; species: string[]; experience: string;
+  modality: Modality; status: ProfileStatus; publicName: string; description: string; city: string; generalArea: string; species: string[]; sizes: string[]; experience: string;
   photos: LocalPhoto[]; services: Service[]; coverage: string; visitDuration: string; facilities: string; capacity: string; conditions: string;
   availability: { days: string[]; start: string; end: string; blockedDates: string[] }; requirementsAccepted: boolean;
 };
 export function createProfile(modality: Modality): CareProfile {
-  return { modality, status: "draft", publicName: "", description: "", city: "", species: [], experience: "", photos: [], services: [], coverage: "", visitDuration: "", facilities: "", capacity: "", conditions: "", availability: { days: [], start: "09:00", end: "17:00", blockedDates: [] }, requirementsAccepted: false };
+  return { modality, status: "draft", publicName: "", description: "", city: "", generalArea: "", species: [], sizes: [], experience: "", photos: [], services: [], coverage: "", visitDuration: "", facilities: "", capacity: "", conditions: "", availability: { days: [], start: "09:00", end: "17:00", blockedDates: [] }, requirementsAccepted: false };
 }
 export function uniqueModalities(selected: readonly Modality[]): Modality[] {
   return modalities.filter((item) => selected.includes(item.id)).map((item) => item.id);

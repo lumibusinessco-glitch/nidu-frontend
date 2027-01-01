@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-30T22:47:58.619Z",
+  "checks": [
+    "domicilio: completeness, unchanged membership/verification gates, allowlist privacy, enabled services, detached snapshot, private token blocking",
+    "hogar: completeness, unchanged membership/verification gates, allowlist privacy, enabled services, detached snapshot, private token blocking",
+    "guarderia: completeness, unchanged membership/verification gates, allowlist privacy, enabled services, detached snapshot, private token blocking",
+    "Recognizable contact/address patterns rejected; ordinary public copy allowed; pricing unchanged"
+  ],
+  "passed": true
+}

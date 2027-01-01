@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-30T22:57:18.631Z",
+  "audits": [
+    {
+      "name": "public-unavailable",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "publication-preview-domicilio",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "public-domicilio",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "public-domicilio",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "public-domicilio",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "public-domicilio",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "public-domicilio",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "public-domicilio",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    },
+    {
+      "name": "publication-preview-hogar",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "public-hogar",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "public-hogar",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "public-hogar",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "public-hogar",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "public-hogar",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "public-hogar",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    },
+    {
+      "name": "publication-preview-guarderia",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "public-guarderia",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    },
+    {
+      "name": "public-guarderia",
+      "width": 360,
+      "scrollWidth": 360,
+      "violations": []
+    },
+    {
+      "name": "public-guarderia",
+      "width": 390,
+      "scrollWidth": 390,
+      "violations": []
+    },
+    {
+      "name": "public-guarderia",
+      "width": 768,
+      "scrollWidth": 768,
+      "violations": []
+    },
+    {
+      "name": "public-guarderia",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "violations": []
+    },
+    {
+      "name": "public-guarderia",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "violations": []
+    },
+    {
+      "name": "publication-management",
+      "width": 320,
+      "scrollWidth": 320,
+      "violations": []
+    }
+  ],
+  "checks": [
+    "domicilio: complete draft, shared preview, independent public page, privacy, six viewport audits, real publication and reservation still blocked, safe sharing",
+    "hogar: complete draft, shared preview, independent public page, privacy, six viewport audits, real publication and reservation still blocked, safe sharing",
+    "guarderia: complete draft, shared preview, independent public page, privacy, six viewport audits, real publication and reservation still blocked, safe sharing",
+    "Unpublish/edit invalidation isolate modalities; unsafe free text omitted in preview and blocks session publication; no storage, identity leaks, HTTP/JS errors or mutations; reload clears snapshots"
+  ],
+  "routes": [
+    {
+      "route": "/cuidadores/domicilio",
+      "status": 200
+    },
+    {
+      "route": "/cuidadores/hogar",
+      "status": 200
+    },
+    {
+      "route": "/cuidadores/guarderia",
+      "status": 200
+    }
+  ],
+  "httpErrors": [],
+  "errors": [],
+  "mutations": [],
+  "passed": true
+}
